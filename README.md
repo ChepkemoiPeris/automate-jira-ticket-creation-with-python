@@ -1,5 +1,5 @@
 # Automate JIRA Ticket Creation with Python
-A Flask-based microservice that automates the creation of JIRA tickets whenever a GitHub issue is flagged or commented with /createJIRA.
+A Flask-based microservice that automates the creation of JIRA tickets whenever a GitHub issue is flagged or commented with /jira
 This makes it easy to bridge GitHub issue tracking with JIRA project management.
 
 ## Features
